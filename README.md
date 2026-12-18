@@ -26,9 +26,7 @@ The standard archived cohort registered no crossings over eight direction-days, 
 
 - [f01.py](f01.py)
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d1809814ca687f8135472b252)
 
