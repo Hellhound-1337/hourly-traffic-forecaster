@@ -1,6 +1,6 @@
 # Hourly Traffic Forecaster
 
-Forecast observed traffic across practical horizons and show where warning intervals fail or widen.
+A useful forecast should show where it stops being dependable. Forecast observed traffic at practical horizons and inspect where warning intervals fail or widen.
 
 ## Run locally
 
@@ -28,8 +28,8 @@ The standard archived cohort registered no crossings over eight direction-days, 
 
 ## Case study
 
-[Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d1809814ca687f8135472b252)
+[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
-Private review snapshot; no public distribution license is granted here.
+Portfolio demonstration. Copyright remains with the author; no public reuse license has been granted. See source notices for third-party data.
